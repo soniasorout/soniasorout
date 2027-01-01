@@ -19,4 +19,4 @@ Create a production build with `npm run build`; Vite writes the ready-to-publish
 
 ## Personalize
 
-Update the name, initials, and profile copy in `index.html`. Replace the project placeholders with real project descriptions and links when ready. Add contact and professional profile links when you have those details.
+The portfolio is personalized for Sonia Sorout. Before sharing it with recruiters, replace the clearly marked sample work-experience and project copy in `index.html` with accurate details. Add real project/demo links and contact or professional profile links when available.
